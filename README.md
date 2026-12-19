@@ -2,6 +2,8 @@
 
 I am an Islamic Scholar, Educator, and Educational Coordinator with a strong academic foundation in classical Islamic sciences and Arabic literature, currently exploring the world of technology and software development.
 
+---
+
 #### 🎓 Education & Credentials
 * **MA in Islamic Studies & Arabic Literature** (2020–2023) — *Focused on classical texts, linguistic analysis, and scholarly research.*
 * **Dars-e-Nizami** (2015–2022) | *Kanzu-ul-Madaris Board, Dawat-e-Islami* — *Comprehensive training in Fiqh, Tafsir, Hadith, and Arabic grammar.*
@@ -17,17 +19,15 @@ I am an Islamic Scholar, Educator, and Educational Coordinator with a strong aca
 * Bridging traditional Islamic education with modern digital tools.
 * Building and learning clean, useful web and software projects.
 
-<!--
-**aliahmad-92/aliahmad-92** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+#### 📊 GitHub Stats
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=aliahmad-92&show_icons=true&theme=tokyonight" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aliahmad-92&layout=compact&theme=tokyonight" alt="Top Languages" height="165" />
+</p>
+
+<p align="left">
+  <img src="https://streak-stats.demolab.com/?user=aliahmad-92&theme=tokyonight" alt="GitHub Streak" />
+</p>
